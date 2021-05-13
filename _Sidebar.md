@@ -1,5 +1,5 @@
 ### 기획
-- [🖼 화면구성 및 백로그](https://www.notion.so/sohyun/3779d40dec6a400daf7a243bfaa3ba69)
+- [🖼 화면구성 및 백로그]()
 
 ### 컨벤션
 - [🤝 커밋 컨벤션](https://github.com/routinder/routinder_front/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(commit-convention))
